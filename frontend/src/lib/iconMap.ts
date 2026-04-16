@@ -1,0 +1,60 @@
+import {
+  Globe,
+  Globe2,
+  Users,
+  BookOpen,
+  ArrowRight,
+  Play,
+  Target,
+  Eye,
+  Heart,
+  GraduationCap,
+  Microscope,
+  Building2,
+  Plane,
+  Award,
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  MessageSquare,
+  Facebook,
+  Twitter,
+  Linkedin,
+  Youtube,
+  Quote,
+  type LucideIcon,
+} from "lucide-react";
+
+const iconMap: Record<string, LucideIcon> = {
+  Globe,
+  Globe2,
+  Users,
+  BookOpen,
+  ArrowRight,
+  Play,
+  Target,
+  Eye,
+  Heart,
+  GraduationCap,
+  Microscope,
+  Building2,
+  Plane,
+  Award,
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  MessageSquare,
+  Facebook,
+  Twitter,
+  Linkedin,
+  Youtube,
+  Quote,
+};
+
+export function getIcon(name: string): LucideIcon | undefined {
+  return iconMap[name];
+}
+
+export default iconMap;
