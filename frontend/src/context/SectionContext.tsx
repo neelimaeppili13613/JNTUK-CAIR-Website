@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import { getSectionsByGroup, type PageSection } from "@/api/public";
+import { getSectionsByGroup,  } from "@/api/public";
 
 interface SectionContextValue {
   sections: Record<string, Record<string, any>>;

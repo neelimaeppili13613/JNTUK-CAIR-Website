@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Globe, Users, BookOpen, ArrowRight, Play } from "lucide-react";
+import { Globe, Users, BookOpen,  } from "lucide-react";
 import api from "@/api/axios";
 import { useSection } from "@/context/SectionContext";
 import { getIcon } from "@/lib/iconMap";
