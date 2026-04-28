@@ -6,7 +6,7 @@ import api from "@/api/axios";
 import { useSection } from "@/context/SectionContext";
 import { getIcon } from "@/lib/iconMap";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_API_URL;
 
 const defaultStats = [
   { value: "50+", label: "Partner Universities", icon: "Globe" },
