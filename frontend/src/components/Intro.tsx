@@ -53,7 +53,7 @@ export default function Intro() {
       try {
         const res = await api.get("/images?section=intro");
         if (res.data && res.data.length > 0) {
-          setIntroImage(`http://localhost:5000${res.data[0].url}`);
+          setIntroImage(`https://jntuk-cair-website.onrender.com${res.data[0].url}`);
         }
       } catch (error) {
         console.error("Failed to load intro image", error);

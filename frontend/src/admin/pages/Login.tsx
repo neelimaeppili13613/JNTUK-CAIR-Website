@@ -21,7 +21,7 @@ const handleSubmit = async (e: React.FormEvent) => {
 
   try {
     const response = await axios.post(
-      "http://localhost:5000/api/auth/login",
+      "https://jntuk-cair-website.onrender.com/api/auth/login",
       {
         email: formData.email,
         password: formData.password,

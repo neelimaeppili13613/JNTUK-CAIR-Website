@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { Image as ImageIcon, X, Loader2, ZoomIn } from "lucide-react";
 import api from "@/api/axios";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "htthttps://jntuk-cair-website.onrender.comp://localhost:5000";
 
 // ✅ Maps DB category keys to display names
 const CATEGORY_LABELS: Record<string, string> = {

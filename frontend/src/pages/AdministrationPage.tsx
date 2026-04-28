@@ -41,7 +41,7 @@ export default function AdministrationPage() {
               {/* Image */}
               <div className="h-[340px] overflow-hidden">
                 <img
-                  src={`http://localhost:5000${img.url}`}
+                  src={`https://jntuk-cair-website.onrender.com${img.url}`}
                   alt={img.caption || "Administration"}
                   className="w-full h-full object-cover"
                 />

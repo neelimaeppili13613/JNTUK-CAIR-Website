@@ -9,7 +9,7 @@ import {
   type ImageType,
 } from "../services/image.api";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://jntuk-cair-website.onrender.com"
 
 export default function Images() {
   const [images, setImages] = useState<ImageType[]>([]);

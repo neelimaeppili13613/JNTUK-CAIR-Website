@@ -108,7 +108,6 @@ export default function FeatureCards() {
               return heading;
             })()}
           </h2>
-
           <p className="text-white/60 max-w-2xl mx-auto text-lg">
             {data.subtitle || fallback.subtitle}
           </p>

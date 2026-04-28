@@ -106,7 +106,7 @@ export default function BlockEditor({
           class: ImageTool as any,
           config: {
             endpoints: {
-              byFile: "http://localhost:5000/api/images/editor-upload",
+              byFile: "https://jntuk-cair-website.onrender.com/api/images/editor-upload",
             },
 
             additionalRequestHeaders: {

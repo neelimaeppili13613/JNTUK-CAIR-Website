@@ -15,7 +15,7 @@ export default function Header() {
               <div className="relative w-16 h-16 rounded-full bg-gradient-to-br from-[#0f172a] to-[#1e293b] p-0.5 shadow-lg">
                 <div className="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden">
                   <img
-                    src="http://localhost:5000/uploads/images/logo.png"
+                    src="https://jntuk-cair-website.onrender.com/uploads/images/logo.png"
                     alt="JNTUK Logo"
                     className="h-12 w-12 object-contain"
                   />

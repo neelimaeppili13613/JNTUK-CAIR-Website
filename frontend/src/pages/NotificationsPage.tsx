@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Megaphone } from "lucide-react";
 import axios from "@/api/axios";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "hhttps://jntuk-cair-website.onrender.com";
 
 interface Notification {
   id: number;

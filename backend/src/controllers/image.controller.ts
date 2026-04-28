@@ -150,7 +150,7 @@ export const editorImageUpload = async (req: Request, res: Response) => {
       return res.status(400).json({ success: 0 });
     }
 
-    const imageUrl = `http://localhost:5000/uploads/images/${req.file.filename}`;
+    const imageUrl = `${process.env.VITE_API_URL}/uploads/images/${req.file.filename}`;
 
     return res.json({
       success: 1,
